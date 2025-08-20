@@ -1,0 +1,5 @@
+public void logowanie () {
+Podaj nazwe
+Podaj haslo
+
+}

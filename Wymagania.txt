@@ -2,3 +2,5 @@ Logowanie do aplikacji:
 
 - normy bezpieczeństwa
 - wygasa co 30 dni
+
+titak

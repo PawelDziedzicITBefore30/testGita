@@ -3,3 +3,11 @@ Podaj nazwe
 Podaj haslo
 
 }
+
+Logowanie Microsoft
+
+public void logowanie () {
+Podaj nazwe
+Podaj haslo
+
+}

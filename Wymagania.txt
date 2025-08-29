@@ -3,4 +3,13 @@ Logowanie do aplikacji:
 - normy bezpieczeństwa
 - wygasa co 30 dni
 
-titak
+
+Logowanie Google do aplikacji:
+
+- normy bezpieczeństwa
+- wygasa co 30 dni
+
+Logowanie Microsoft do aplikacji:
+
+- normy bezpieczeństwa
+- wygasa co 30 dni

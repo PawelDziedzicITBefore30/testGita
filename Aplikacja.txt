@@ -18,3 +18,9 @@ Podaj nazwe
 Podaj haslo
 
 }
+
+public void przypomnienieHasla () {
+Podaj Nazwe
+Podaj kodUwierzytelnienie
+
+}
